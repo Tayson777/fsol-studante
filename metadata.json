@@ -1,0 +1,5 @@
+{
+  "name": "FSOL Student Management System",
+  "description": "A web application to manage student registration, payments, and generate professional receipts for FSOL Ferrosol Training Center. All data is stored locally in the browser.",
+  "requestFramePermissions": []
+}
